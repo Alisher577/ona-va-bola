@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Env (secrets)
+.env
+.env.local
+.env*.local
+
+# Next.js
+.next/
+out/
+
+# Prisma / SQLite
+prisma/migrations/
+*.db
+prisma/*.db
+dev.db
+
+# Debug
+npm-debug.log*
+.DS_Store
+*.pem
